@@ -205,26 +205,27 @@ function App() {
               </div>
 
               <div className="grid min-w-0 gap-3 md:grid-rows-[auto_1fr]">
-                <div role="group" aria-label="Employers" className="grid grid-cols-2 gap-3">
-                  <div className="grid h-16 min-w-0 place-items-center rounded-lg border border-divider bg-white px-3">
-                    <img
-                      src={import.meta.env.BASE_URL + 'hashedin-logo.png'}
-                      alt="HashedIn by Deloitte"
-                      width="400"
-                      height="129"
-                      className="h-9 w-full max-w-28 object-contain"
-                    />
-                  </div>
-                  <div className="grid h-16 min-w-0 place-items-center rounded-lg border border-divider bg-white px-3">
-                    <img
-                      src={import.meta.env.BASE_URL + 'infosys-logo.png'}
-                      alt="Infosys"
-                      width="330"
-                      height="132"
-                      className="h-8 w-full max-w-24 object-contain"
-                    />
-                  </div>
-                </div>
+                <ul aria-label="Employers and clients" className="grid grid-cols-2 gap-3">
+                  {experiences.map(({ company, companyLogo, client, clientLogo }) => (
+                    <li key={company} className="grid min-w-0 gap-2">
+                      <div className="hero-logo-tile grid h-16 place-items-center rounded-lg border border-divider px-3">
+                        <img
+                          src={import.meta.env.BASE_URL + companyLogo}
+                          alt={company}
+                          className="h-9 w-full max-w-28 object-contain"
+                        />
+                      </div>
+                      <div className="hero-logo-tile flex h-12 items-center justify-center gap-2 rounded-lg border border-divider px-3">
+                        <span className="text-xs text-secondary-text">Client</span>
+                        <img
+                          src={import.meta.env.BASE_URL + clientLogo}
+                          alt={client}
+                          className="max-h-6 min-w-0 max-w-[4.75rem] object-contain"
+                        />
+                      </div>
+                    </li>
+                  ))}
+                </ul>
                 <HeroTerminal />
               </div>
             </div>

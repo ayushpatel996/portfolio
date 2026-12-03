@@ -64,6 +64,18 @@ body {
   color: rgb(var(--content));
 }
 
+.hero-logo-tile {
+  background-color: white;
+}
+
+:root[data-theme='charcoal'] .hero-logo-tile {
+  background-color: rgb(var(--surface));
+}
+
+:root[data-theme='charcoal'] .hero-logo-tile img {
+  filter: brightness(0) invert(1);
+}
+
 :where(a, button, summary):focus-visible {
   outline: 2px solid rgb(var(--theme-accent));
   outline-offset: 2px;

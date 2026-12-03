@@ -5,7 +5,9 @@ const financialAdvisoryImprovement = '25–30%';
 export const experiences = [
   {
     client: 'Edward Jones',
+    clientLogo: 'edward-jones-logo.png',
     company: 'HashedIn by Deloitte',
+    companyLogo: 'hashedin-logo.png',
     role: 'Software Engineer 2',
     period: 'Oct 2025 - Present',
     location: 'Pune, MH',
@@ -21,7 +23,9 @@ export const experiences = [
   },
   {
     client: 'Cisco',
+    clientLogo: 'cisco-logo.png',
     company: 'Infosys',
+    companyLogo: 'infosys-logo.png',
     role: 'Digital Specialist Engineer',
     period: 'Jun 2022 - Oct 2025',
     location: 'Bangalore, KA',
