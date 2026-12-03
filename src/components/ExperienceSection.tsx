@@ -21,7 +21,7 @@ export function ExperienceSection() {
               className="relative focus-within:!transform-none focus-within:!opacity-100 motion-reduce:!transform-none motion-reduce:!opacity-100 md:grid md:grid-cols-2"
             >
               <article className={`rounded-xl border border-divider bg-surface p-6 ${index % 2 === 0 ? 'md:mr-12' : 'md:col-start-2 md:ml-12'}`}>
-                <h3 className="mb-3 text-xl font-bold text-content">{client}</h3>
+                <h3 className="mb-3 text-xl font-bold text-content">{company}</h3>
                 <ul aria-label="Technologies" className="mb-4 flex flex-wrap gap-2">
                   {tech.map((technology) => (
                     <li key={technology} className="rounded border border-divider bg-section px-2 py-1 font-mono text-xs text-content">
@@ -30,7 +30,7 @@ export function ExperienceSection() {
                   ))}
                 </ul>
                 <p className="mb-3 text-sm text-content">
-                  {role} · <span className="font-semibold text-theme-accent">{company}</span>
+                  {role} · <span className="font-semibold text-theme-accent"><span className="sr-only">Client: </span>{client}</span>
                 </p>
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-secondary-text">
                   <span>{period}</span>
