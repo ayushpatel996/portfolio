@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useState } from 'react';
 import {
   Code2, Database, Cloud, Award,
-  Briefcase, Mail, Github, Linkedin, ExternalLink, Layers, Phone, Moon, Sun,
+  Briefcase, Github, Linkedin, ExternalLink, Layers, Moon, Sun,
   type LucideIcon,
 } from 'lucide-react';
 import { ExperienceSection } from './components/ExperienceSection';
@@ -194,12 +194,10 @@ function App() {
                     View work
                   </a>
                   <a
-                    href="https://drive.google.com/file/d/1IkEwcC6rfWROk8N-kVH3YtydH3_LshXI/view?usp=drive_link"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="#contact"
                     className="rounded-lg border border-theme-accent/50 px-5 py-3 font-semibold text-theme-accent transition-colors hover:bg-theme-accent/10"
                   >
-                    Résumé
+                    Request résumé
                   </a>
                 </div>
               </div>
@@ -295,45 +293,28 @@ function App() {
           <div className="max-w-2xl mx-auto text-center">
             <h2 id="contact-title" className="mb-8 text-3xl font-bold">Get in touch</h2>
 
-            <p className="text-secondary-text mb-12">
-              Ready to level up your team? Let's connect and discuss how I can contribute to your next project.
+            <p className="mb-8 text-secondary-text">
+              For opportunities, project inquiries, or a copy of my résumé, connect with me on LinkedIn.
             </p>
 
-            <div className="flex flex-wrap justify-center gap-6">
-              <a
-                href="mailto:ayush.patel.996@gmail.com"
-                className="group flex max-w-full items-center gap-2 rounded-xl border border-divider bg-surface px-3 py-3 transition-all hover:border-theme-accent hover:bg-theme-accent hover:text-on-accent sm:gap-3 sm:px-6"
-              >
-                <Mail aria-hidden="true" className="size-5 shrink-0 text-theme-accent group-hover:text-on-accent" />
-                <span className="break-all font-mono text-sm sm:text-base">ayush.patel.996@gmail.com</span>
-              </a>
-              <a
-                href="tel:+917987351889"
-                className="flex items-center gap-3 px-6 py-3 bg-surface border border-divider rounded-xl hover:border-theme-accent hover:bg-theme-accent hover:text-on-accent transition-all group"
-              >
-                <Phone aria-hidden="true" className="w-5 h-5 text-theme-accent group-hover:text-on-accent" />
-                <span className="font-mono">+91 7987351889</span>
-              </a>
-            </div>
-
-            <div className="flex justify-center gap-6 mt-12">
-              <a
-                href="https://github.com/ayushpatel996"
-                aria-label="GitHub"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-12 h-12 flex items-center justify-center border border-divider rounded-xl hover:border-theme-accent hover:bg-theme-accent group transition-all"
-              >
-                <Github aria-hidden="true" className="w-5 h-5 text-secondary-text group-hover:text-on-accent" />
-              </a>
+            <div className="flex flex-wrap justify-center gap-3">
               <a
                 href="https://www.linkedin.com/in/ayushpatel1312/"
-                aria-label="LinkedIn"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-12 h-12 flex items-center justify-center border border-divider rounded-xl hover:border-theme-accent hover:bg-theme-accent group transition-all"
+                className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-theme-accent px-4 font-semibold text-on-accent transition-colors hover:bg-theme-accent/90"
               >
-                <Linkedin aria-hidden="true" className="w-5 h-5 text-secondary-text group-hover:text-on-accent" />
+                <Linkedin aria-hidden="true" className="size-5" />
+                Connect on LinkedIn
+              </a>
+              <a
+                href="https://github.com/ayushpatel996"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-divider bg-surface px-4 font-semibold text-content transition-colors hover:border-theme-accent hover:text-theme-accent"
+              >
+                <Github aria-hidden="true" className="size-5" />
+                GitHub
               </a>
             </div>
 

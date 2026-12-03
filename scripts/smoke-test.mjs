@@ -116,7 +116,8 @@ try {
       assert.equal(await details.evaluate((element) => element.open), true);
       assert.ok(await details.getByText('Built and deployed services with Docker and Kubernetes').isVisible());
       await page.getByRole('link', { name: 'GitHub', exact: true }).waitFor();
-      await page.getByRole('link', { name: 'LinkedIn', exact: true }).waitFor();
+      await page.getByRole('link', { name: 'Connect on LinkedIn', exact: true }).waitFor();
+      assert.equal(await page.locator('a[href^="mailto:"], a[href^="tel:"]').count(), 0);
       await page.getByRole('img', { name: 'HashedIn by Deloitte' }).evaluate((image) => image.decode());
       await page.getByRole('img', { name: 'Infosys' }).evaluate((image) => image.decode());
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width, 'The page must fit the viewport');

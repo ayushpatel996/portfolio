@@ -44,4 +44,4 @@ GitHub Actions runs the [build and smoke test](.github/workflows/check.yml) on p
 
 ## Contact
 
-[Email](mailto:ayush.patel.996@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ayushpatel1312/) · [GitHub](https://github.com/ayushpatel996)
+[LinkedIn](https://www.linkedin.com/in/ayushpatel1312/) · [GitHub](https://github.com/ayushpatel996)
