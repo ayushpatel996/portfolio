@@ -194,10 +194,12 @@ function App() {
                     View work
                   </a>
                   <a
-                    href="#contact"
+                    href="https://drive.google.com/file/d/1IkEwcC6rfWROk8N-kVH3YtydH3_LshXI/view?usp=drive_link"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="rounded-lg border border-theme-accent/50 px-5 py-3 font-semibold text-theme-accent transition-colors hover:bg-theme-accent/10"
                   >
-                    Request résumé
+                    Résumé
                   </a>
                 </div>
               </div>
@@ -294,15 +296,21 @@ function App() {
             <h2 id="contact-title" className="mb-8 text-3xl font-bold">Get in touch</h2>
 
             <p className="mb-8 text-secondary-text">
-              For opportunities, project inquiries, or a copy of my résumé, connect with me on LinkedIn.
+              For opportunities or project inquiries, reach out by email or on LinkedIn.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3">
               <a
+                href="mailto:ayush.patel.996@gmail.com"
+                className="inline-flex min-h-11 max-w-full items-center break-all rounded-lg bg-theme-accent px-4 font-semibold text-on-accent transition-colors hover:bg-theme-accent/90"
+              >
+                ayush.patel.996@gmail.com
+              </a>
+              <a
                 href="https://www.linkedin.com/in/ayushpatel1312/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-theme-accent px-4 font-semibold text-on-accent transition-colors hover:bg-theme-accent/90"
+                className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-divider bg-surface px-4 font-semibold text-content transition-colors hover:border-theme-accent hover:text-theme-accent"
               >
                 <Linkedin aria-hidden="true" className="size-5" />
                 Connect on LinkedIn
